@@ -1,0 +1,6 @@
+{
+  "name": "Class 12A8 — Christmas Memories",
+  "description": "A 60-second interactive Christmas greeting showreel for Class 12A8 featuring preloaded class memories, slow horizontal wishes, snowfall, and festive background music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
